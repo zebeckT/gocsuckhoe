@@ -55,6 +55,18 @@ export default function HomeClient() {
     };
   }, [isDesktop, activeIndex]);
 
+  // Track the footer's natural height so it can be bottom-aligned on desktop.
+  const [footerHeight, setFooterHeight] = useState(0);
+  useEffect(() => {
+    const el = footerSectionRef.current;
+    if (!isDesktop || !el) return;
+    const update = () => setFooterHeight(el.offsetHeight);
+    update();
+    const ro = new ResizeObserver(update);
+    ro.observe(el, { box: 'border-box' });
+    return () => ro.disconnect();
+  }, [isDesktop]);
+
   const goToSection = useCallback((nextIdx: number) => {
     if (nextIdx < 0 || nextIdx >= TOTAL_SECTIONS || isAnimatingRef.current) return;
     isAnimatingRef.current = true;
@@ -76,13 +88,6 @@ export default function HomeClient() {
       if (isAnimatingRef.current) {
         e.preventDefault();
         return;
-      }
-
-      // If on footer section and footer has internal scroll, allow scrolling up only when at top of footer
-      if (activeIndex === TOTAL_SECTIONS - 1 && footerSectionRef.current) {
-        if (e.deltaY < 0 && footerSectionRef.current.scrollTop > 2) {
-          return;
-        }
       }
 
       if (Math.abs(e.deltaY) < 25) return;
@@ -419,7 +424,12 @@ export default function HomeClient() {
           <div
             className="fp-track"
             style={{
-              transform: `translate3d(0, -${activeIndex * 100}vh, 0)`,
+              // Like fullpage.js `fp-auto-height`: the footer's bottom edge lines up
+              // with the viewport bottom instead of its top with the viewport top.
+              transform:
+                activeIndex === TOTAL_SECTIONS - 1 && footerHeight > 0
+                  ? `translate3d(0, calc(-${(TOTAL_SECTIONS - 2) * 100}vh - ${footerHeight}px), 0)`
+                  : `translate3d(0, -${activeIndex * 100}vh, 0)`,
             }}
           >
             {sectionsContent}
