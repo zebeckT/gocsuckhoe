@@ -103,7 +103,7 @@ export default function Header() {
               alt={COMPANY.name}
               className="brand_logo_img"
             />
-            <span className="brand_logo_text">
+            <span className="brand_logo_text notranslate" translate="no">
               <small>CÔNG TY CỔ PHẦN</small>
               <strong>{COMPANY.shortName.toUpperCase()}</strong>
             </span>

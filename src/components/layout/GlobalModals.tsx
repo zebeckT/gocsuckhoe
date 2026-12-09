@@ -107,7 +107,7 @@ export function GlobalModals() {
             </svg>
           </span>
           <div className="modal_content_wrap">
-            <div className="modal_brand_logo">
+            <div className="modal_brand_logo notranslate" translate="no">
               <img src={COMPANY.logoHeader} alt={COMPANY.name} />
               <strong>{COMPANY.nameUpper}</strong>
             </div>

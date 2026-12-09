@@ -72,7 +72,7 @@ export function FooterElement() {
                     alt={COMPANY.name}
                     className="footer_brand_img"
                   />
-                  <div className="footer_brand_text">
+                  <div className="footer_brand_text notranslate" translate="no">
                     <strong>{COMPANY.nameUpper}</strong>
                     <span>{COMPANY.englishName}</span>
                   </div>
