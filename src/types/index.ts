@@ -93,24 +93,6 @@ export interface MediaPost {
   isSustainabilityActivity?: boolean;
 }
 
-export interface TimelineMilestone {
-  year: string;
-  displayYear: string;
-  image: string;
-  paragraphs: string[];
-}
-
-export interface AwardCard {
-  title: string;
-  image: string;
-  fullImage: string;
-}
-
-export interface AwardSlideGroup {
-  years: string[];
-  awards: AwardCard[];
-}
-
 export interface JobPosting {
   slug: string;
   title: string;

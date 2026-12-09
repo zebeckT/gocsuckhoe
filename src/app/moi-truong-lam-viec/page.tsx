@@ -12,11 +12,11 @@ export default function MoiTruongLamViecPage() {
           <div className="content">
             <h1 className="title">Môi trường làm việc</h1>
             <p>
-              Tại Dược phẩm Hoa Linh, chúng tôi đề cao thế mạnh và giá trị riêng của mỗi cá nhân.
+              Tại XNK Trung ương 29, chúng tôi đề cao thế mạnh và giá trị riêng của mỗi cá nhân.
               Công ty hiểu giá trị của mỗi người, để mỗi cá nhân đều được phát huy tối đa năng lực
               sáng tạo, khẳng định bản thân và luôn được ghi nhận xứng đáng. Tất cả cùng nhau đoàn
               kết, cố gắng xây dựng một môi trường làm việc đảm bảo chuyên nghiệp, đề cao trách
-              nhiệm, thúc đẩy sáng tạo, là sức mạnh nội lực giúp ngôi nhà chung Hoa Linh ngày càng
+              nhiệm, thúc đẩy sáng tạo, là sức mạnh nội lực giúp ngôi nhà chung XNK Trung ương 29 ngày càng
               thịnh vượng.
             </p>
           </div>
@@ -69,7 +69,7 @@ export default function MoiTruongLamViecPage() {
             >
               <div className="content">
                 <p style={{ marginBottom: '1.5rem' }}>
-                  Hoa Linh hết sức chú trọng việc đào tạo, trau dồi kiến thức và phát huy năng lực
+                  XNK Trung ương 29 hết sức chú trọng việc đào tạo, trau dồi kiến thức và phát huy năng lực
                   của mỗi CBNV trong Công ty. Tùy vào từng vị trí, bản chất công việc, năng lực và
                   nguyện vọng của mỗi nhân viên, Công ty sẽ có kế hoạch đào tạo phù hợp nhằm nâng
                   cao trình độ, kỹ năng cho từng vị trí công việc:
@@ -83,7 +83,7 @@ export default function MoiTruongLamViecPage() {
                   vụ. Người chuyển đổi vị trí công việc được hướng dẫn nghiệp vụ ở vị trí mới.
                 </p>
                 <p style={{ marginBottom: '1.5rem' }}>
-                  - Đào tạo nội bộ định kỳ: Hàng năm, Hoa Linh thường tổ chức đào tạo văn hóa doanh
+                  - Đào tạo nội bộ định kỳ: Hàng năm, XNK Trung ương 29 thường tổ chức đào tạo văn hóa doanh
                   nghiệp và kiểm tra kiến thức sản phẩm.
                 </p>
                 <p style={{ marginBottom: '2.5rem' }}>
@@ -128,7 +128,7 @@ export default function MoiTruongLamViecPage() {
                     cao năng lực CBNV.
                   </li>
                   <li>
-                    Cơ hội phát triển bản thân tại Công ty: rất nhiều vị trí Quản lý của Hoa Linh
+                    Cơ hội phát triển bản thân tại Công ty: rất nhiều vị trí Quản lý của XNK Trung ương 29
                     được đề bạt từ các CBNV nội bộ.
                   </li>
                   <li>Chế độ BHXH, BHYT, BHTN: theo quy định của pháp luật.</li>

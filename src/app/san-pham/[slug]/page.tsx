@@ -21,10 +21,10 @@ export async function generateMetadata({
   const { slug } = await params;
   const product = getProductBySlug(slug);
   if (!product) {
-    return { title: 'Sản phẩm - Dược Hoa Linh' };
+    return { title: 'Sản phẩm - XNK Trung ương 29' };
   }
   return {
-    title: `${product.fullTitle} - Dược Hoa Linh`,
+    title: `${product.fullTitle} - XNK Trung ương 29`,
     description: product.shortDesc,
   };
 }

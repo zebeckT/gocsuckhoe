@@ -10,21 +10,21 @@ export const PRODUCT_CATEGORIES: Record<string, ProductCategoryInfo> = {
     name: 'Dược phẩm',
     englishName: 'Pharmaceuticals',
     description:
-      'Những nhà sáng lập của Dược phẩm Hoa Linh là các dược sĩ, bác sĩ trưởng thành trong một gia đình có truyền thống về Y dược. Vì vậy, ngay từ khi thành lập, Dược phẩm Hoa Linh đã nỗ lực hướng tới tìm kiếm những giải pháp chăm sóc sức khoẻ mà tính hiệu quả luôn được xem xét để song hành với yếu tố an toàn cho cơ thể. Các nhà nghiên cứu, các dược sĩ, bác sĩ ở Hoa Linh luôn được khuyến khích tiếp cận với những tri thức và công nghệ tiên tiến nhất, đồng thời chú trọng hợp tác chuyên môn liên ngành để cùng tạo ra những sản phẩm dược phẩm đáp ứng được yêu cầu trên.',
+      'Những nhà sáng lập của XNK Trung ương 29 là các dược sĩ, bác sĩ trưởng thành trong một gia đình có truyền thống về Y dược. Vì vậy, ngay từ khi thành lập, XNK Trung ương 29 đã nỗ lực hướng tới tìm kiếm những giải pháp chăm sóc sức khoẻ mà tính hiệu quả luôn được xem xét để song hành với yếu tố an toàn cho cơ thể. Các nhà nghiên cứu, các dược sĩ, bác sĩ ở XNK Trung ương 29 luôn được khuyến khích tiếp cận với những tri thức và công nghệ tiên tiến nhất, đồng thời chú trọng hợp tác chuyên môn liên ngành để cùng tạo ra những sản phẩm dược phẩm đáp ứng được yêu cầu trên.',
   },
   'duoc-my-pham-va-lam-dep': {
     slug: 'duoc-my-pham-va-lam-dep',
     name: 'Dược mỹ phẩm & Làm đẹp',
     englishName: 'Cosmeceuticals & Beauty',
     description:
-      'Dược mỹ phẩm (Cosmeceuticals) là sự kết hợp của Mỹ phẩm (Cosmetic) và Dược phẩm (Pharmaceutical). Tại Hoa Linh, Dược mỹ phẩm được nghiên cứu dựa trên các tiêu chuẩn an toàn cho sức khoẻ như các loại dược phẩm. Mỗi sản phẩm Dược mỹ phẩm đều phải trải qua quy trình kiểm định nghiêm ngặt trong các phòng thí nghiệm, theo các tiêu chuẩn và quy định chặt chẽ của các cơ quan chức năng trước khi đến tay người tiêu dùng. Khác với Hoá mỹ phẩm, Dược mỹ phẩm không chỉ giúp làm đẹp an toàn mà còn hỗ trợ phục hồi, chăm sóc và nuôi dưỡng vẻ đẹp tự nhiên, bền vững.',
+      'Dược mỹ phẩm (Cosmeceuticals) là sự kết hợp của Mỹ phẩm (Cosmetic) và Dược phẩm (Pharmaceutical). Tại XNK Trung ương 29, Dược mỹ phẩm được nghiên cứu dựa trên các tiêu chuẩn an toàn cho sức khoẻ như các loại dược phẩm. Mỗi sản phẩm Dược mỹ phẩm đều phải trải qua quy trình kiểm định nghiêm ngặt trong các phòng thí nghiệm, theo các tiêu chuẩn và quy định chặt chẽ của các cơ quan chức năng trước khi đến tay người tiêu dùng. Khác với Hoá mỹ phẩm, Dược mỹ phẩm không chỉ giúp làm đẹp an toàn mà còn hỗ trợ phục hồi, chăm sóc và nuôi dưỡng vẻ đẹp tự nhiên, bền vững.',
   },
   'thuc-pham-suc-khoe': {
     slug: 'thuc-pham-suc-khoe',
     name: 'Thực phẩm sức khoẻ',
     englishName: 'Nutraceuticals',
     description:
-      'Khái niệm “Nutraceuticals” xuất hiện vào năm 1989 bởi Tiến sĩ người Mỹ Stephen De Felice, là sự kết hợp giữa Nutrition (Dinh dưỡng) và Pharmaceutical (Dược phẩm), dùng để chỉ những thực phẩm phát triển dựa trên cơ sở dinh dưỡng khoa học, có lợi cho sức khoẻ. Sản phẩm Nutraceuticals góp phần phòng ngừa bệnh tật, cải thiện sức khoẻ hàng ngày. Dòng sản phẩm Thực phẩm sức khoẻ của Hoa Linh phát triển theo đúng tinh thần đó. Dựa trên nền tảng kinh nghiệm lâu năm, kiến thức chuyên môn vững vàng về Y học – Dược học – Dinh dưỡng, chúng tôi nghiên cứu và tạo ra những sản phẩm dinh dưỡng khoa học giúp giữ gìn, tăng cường sức khoẻ – tiền đề cho một cuộc sống hạnh phúc.',
+      'Khái niệm “Nutraceuticals” xuất hiện vào năm 1989 bởi Tiến sĩ người Mỹ Stephen De Felice, là sự kết hợp giữa Nutrition (Dinh dưỡng) và Pharmaceutical (Dược phẩm), dùng để chỉ những thực phẩm phát triển dựa trên cơ sở dinh dưỡng khoa học, có lợi cho sức khoẻ. Sản phẩm Nutraceuticals góp phần phòng ngừa bệnh tật, cải thiện sức khoẻ hàng ngày. Dòng sản phẩm Thực phẩm sức khoẻ của XNK Trung ương 29 phát triển theo đúng tinh thần đó. Dựa trên nền tảng kinh nghiệm lâu năm, kiến thức chuyên môn vững vàng về Y học – Dược học – Dinh dưỡng, chúng tôi nghiên cứu và tạo ra những sản phẩm dinh dưỡng khoa học giúp giữ gìn, tăng cường sức khoẻ – tiền đề cho một cuộc sống hạnh phúc.',
   },
 };
 

@@ -13,7 +13,8 @@ Next.js 15 App Router + React 19 + TypeScript, npm.
 - `npm test` — runs `node --test tests/*.test.mjs`, but there is no `tests/` directory, so it exits 0 with zero tests. To test a single module, create a test file first, then run `node --test tests/<name>.test.mjs`.
 - `node scripts/verify-routes.mjs` — starts `next start` on port 3456 and checks every route. Run `npm run build` first.
 - `node scripts/verify-assets.mjs` — checks that every `/theme-assets/...` and `/uploads/...` path referenced in `src/` exists in `public/`.
-- `scripts/build-css.mjs` and `scripts/download-assets.mjs` read from and write to hardcoded absolute paths (`C:\Users\MR.Pac\.gemini\...` scratch folder, `d:\Workspace\HoaLinh`). They are one-off migration tools and will not run from another location without editing.
+- `scripts/build-css.mjs` and `scripts/download-assets.mjs` read from and write to hardcoded absolute paths (`C:\Users\MR.Pac\.gemini\...` scratch folder, `d:\Workspace\HoaLinh`). They are one-off migration tools and will not run from another location without editing. `src/styles/hoalinh-theme.css` has since been edited by hand (rebrand fixes, `#nang-tam-page` scoping, footer lockup), so `build-css.mjs` no longer reproduces it: edit the CSS file directly and do not rerun the generator.
+- `scripts/rebrand-images.ps1` and `scripts/fix-banners.ps1` are one-off rebrand tools that paint Logo 29 over images in `public/` in place. They are not idempotent (rerunning paints over their own output), and `fix-banners.ps1` re-downloads the original banners first.
 
 ## Architecture
 

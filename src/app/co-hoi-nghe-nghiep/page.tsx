@@ -28,7 +28,7 @@ export default function CoHoiNgheNghiepPage() {
             <h1 className="title">Cơ hội nghề nghiệp</h1>
             <p>
               Chúng tôi hiểu rằng để thành công, bạn muốn làm việc tại những công ty có môi trường
-              làm việc thân thiện, với những cơ hội thăng tiến. Tại Hoa Linh, chúng tôi trao quyền
+              làm việc thân thiện, với những cơ hội thăng tiến. Tại XNK Trung ương 29, chúng tôi trao quyền
               cho bạn, hỗ trợ bạn trên con đường phát triển sự nghiệp của mình. Chúng tôi luôn cam
               kết tạo mọi điều kiện thuận lợi nhất giúp bạn đạt được mục tiêu nghề nghiệp, phát huy
               năng lực, khẳng định bản thân, hiện thực hóa những ước mơ, hoài bão.

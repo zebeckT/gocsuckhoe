@@ -5,7 +5,7 @@ import ProductShelfGrid from '@/components/products/ProductShelfGrid';
 import { PRODUCT_CATEGORIES, getProductsByCategory } from '@/data/products';
 
 export const metadata: Metadata = {
-  title: 'Thực phẩm sức khoẻ - Dược Hoa Linh',
+  title: 'Thực phẩm sức khoẻ - XNK Trung ương 29',
 };
 
 export default function ThucPhamSucKhoePage() {
