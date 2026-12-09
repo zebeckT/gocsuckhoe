@@ -12,6 +12,7 @@ export const PRIMARY_MENU: NavItem[] = [
     label: 'Về chúng tôi',
     href: '/ve-chung-toi',
     children: [
+      { label: 'Nâng tầm chất sống Việt', href: '/nang-tam-chat-song-viet' },
       { label: 'Câu chuyện Hoa Linh', href: '/ve-chung-toi/cau-chuyen-hoa-linh' },
       { label: 'Trung tâm nghiên cứu sản phẩm', href: '/ve-chung-toi/trung-tam-nghien-cuu-san-pham' },
       { label: 'Nhà máy sản xuất', href: '/ve-chung-toi/nha-may-san-xuat' },
@@ -37,6 +38,16 @@ export const PRIMARY_MENU: NavItem[] = [
     ],
   },
   { label: 'Đối tác & phân phối', href: '/doi-tac-va-phan-phoi' },
+  {
+    label: 'Truyền thông',
+    href: '/truyen-thong',
+    children: [
+      { label: 'Tin tức – Sự kiện', href: '/tin-tuc-su-kien' },
+      { label: 'Chiến dịch quảng cáo', href: '/chien-dich-quang-cao' },
+      { label: 'Thư viện', href: '/thu-vien' },
+      { label: 'Góc Sức Khỏe', href: '/goc-suc-khoe' },
+    ],
+  },
   {
     label: 'Tuyển dụng',
     href: '/tuyen-dung',
