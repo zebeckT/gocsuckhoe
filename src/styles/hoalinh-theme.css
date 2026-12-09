@@ -498,7 +498,7 @@ body.fp-locked {
 .brand_logo_text strong {
   font-size: 1.52rem;
   font-weight: 700;
-  color: #008a42;
+  color: var(--brand-btn, #036c26);
   letter-spacing: -0.01em;
   white-space: nowrap;
 }
@@ -583,7 +583,7 @@ body.fp-locked {
   display: block;
   font-size: 1.7rem;
   font-weight: 700;
-  color: #00a551;
+  color: var(--brand-btn, #036c26);
   line-height: 1.25;
 }
 
@@ -627,7 +627,7 @@ body.fp-locked {
 
 .modal_brand_logo strong {
   font-size: 1.5rem;
-  color: #00a551;
+  color: var(--brand-btn, #036c26);
 }
 
 input,button,textarea,select,optgroup{font-family:inherit}
@@ -637,3 +637,31 @@ footer .footer_brand_text{display:flex;flex-direction:column;line-height:1.35}
 footer .footer_brand_text strong{font-size:1.8rem;font-weight:700}
 footer .footer_brand_text span{font-size:1.2rem;font-weight:500;opacity:.85;letter-spacing:.02em}
 @media screen and (max-width: 767px){footer .footer_brand_img{width:6rem}footer .footer_brand_text strong{font-size:1.5rem}footer .footer_brand_text span{font-size:1.1rem}}
+/* Nút pill: chiều cao dựa vào line-height một dòng, nên không cho chữ/mũi tên xuống dòng (tránh nút phình gấp đôi) */
+.btn{white-space:nowrap}
+/* Cụm nút hero trang chủ: bỏ độ rộng cố định 19rem để nút co theo chữ, không kéo giãn chiều cao theo nhau */
+#fullpage .section_top_content .section_top_action{align-items:flex-start}
+@media screen and (min-width: 768px){#fullpage #section1 .section_top_action a{width:auto;min-width:19rem;padding:0 2.4rem}}
+/* Mobile: cột chữ hoạt động rất hẹp, tiêu đề 1 dòng chỉ còn một chữ → cho tối đa 3 dòng */
+@media screen and (max-width: 767px){#phat-trien-ben-vung .list_hoatdong .hoatdong .detail .title{-webkit-line-clamp:3;line-clamp:3;font-size:1.6rem;line-height:1.35}}
+/* ===== Màu nút theo logo XNK Trung ương 29 ===== */
+:root{--brand-btn:#036c26;--brand-btn-dark:#02431f}
+.btn{background-color:var(--brand-btn)}
+.btn:hover{background-color:var(--brand-btn-dark);filter:drop-shadow(0 0 0.6rem rgba(3,108,38,.45))}
+.btn.btn_more_nobg{background:rgba(0,0,0,0);color:var(--brand-btn)}
+.btn.btn_more_nobg:hover{background:rgba(0,0,0,0);color:var(--brand-btn-dark);filter:none}
+.btn.btn_more_nobg::after{background-image:url(/brand/icon-more-brand.svg)}
+#slider_news .news .detail .action a{color:var(--brand-btn)}
+.wpcf7-submit,#form_ungtuyen .wpcf7-submit{background-color:var(--brand-btn)}
+.wpcf7-submit:hover,#form_ungtuyen .wpcf7-submit:hover{background-color:var(--brand-btn-dark)}
+.tabs-style1 a{background-color:var(--brand-btn)}
+.tabs-style1 a.active,.tabs-style1 a:hover{background-color:var(--brand-btn-dark)}
+.tabs-product_cat a{color:var(--brand-btn)}
+.tabs-product_cat a:hover,.tabs-product_cat a.active{background-color:var(--brand-btn);color:#fff}
+#pagination .nav-links .page-numbers{color:var(--brand-btn)}
+#pagination .nav-links .page-numbers:not(.dots){border-color:var(--brand-btn)}
+#pagination .nav-links .page-numbers:not(.dots):hover,#pagination .nav-links .page-numbers:not(.dots).current{color:#fff;background-color:var(--brand-btn)}
+.slider_btn{background-image:url(/brand/icon-arrow-brand.svg)}
+.slider_btn:hover{background-color:rgba(3,108,38,.1)}
+#fullpage #section_slider .slider_pagination .swiper-pagination-bullet,.product_cat_slider .swiper-pagination .swiper-pagination-bullet{background-color:var(--brand-btn)}
+#mouse_scroll{background-image:url(/brand/mouse-scroll-brand.svg)}
