@@ -11,13 +11,17 @@ import GlobalFooter from '@/components/layout/Footer';
 import FixedContact from '@/components/layout/FixedContact';
 import { GlobalModals } from '@/components/layout/GlobalModals';
 
+import { COMPANY } from '@/data/company';
+
 export const metadata: Metadata = {
-  title: 'Dược Hoa Linh - Uy tín chất lượng, để bền vững',
-  description:
-    'Tự hào Dược phẩm Hoa Linh, với những trái tim sáng tựa hoa sen, tận tâm chăm sóc sức khoẻ người Việt, nỗ lực không ngừng trên hành trình nâng cao chất lượng cuộc sống cho mọi người, mọi gia đình trên khắp mọi miền đất nước.',
+  title: `${COMPANY.name} - Uy tín chất lượng, để bền vững`,
+  description: `${COMPANY.name} - phân phối dược phẩm, dược mỹ phẩm và thực phẩm sức khoẻ chất lượng, uy tín cho người Việt.`,
   icons: {
-    icon: '/uploads/2024/06/favicon.png',
-    apple: '/uploads/2024/06/favicon.png',
+    icon: [
+      { url: COMPANY.faviconIco },
+      { url: COMPANY.faviconPng, type: 'image/png', sizes: '64x64' },
+    ],
+    apple: COMPANY.faviconPng,
   },
 };
 
@@ -32,7 +36,7 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
-          href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500;1,700&family=Roboto+Mono:wght@500&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700&display=swap"
           rel="stylesheet"
         />
       </head>

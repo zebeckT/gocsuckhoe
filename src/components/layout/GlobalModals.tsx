@@ -4,6 +4,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { useUI } from '@/context/UIContext';
 import { SOCIAL_AND_SHOP_LINKS } from '@/data/navigation';
+import { COMPANY } from '@/data/company';
 
 export function GlobalModals() {
   const router = useRouter();
@@ -106,33 +107,42 @@ export function GlobalModals() {
             </svg>
           </span>
           <div className="modal_content_wrap">
-            <div className="logo">Dược Hoa Linh</div>
+            <div className="modal_brand_logo">
+              <img src={COMPANY.logoHeader} alt={COMPANY.name} />
+              <strong>{COMPANY.nameUpper}</strong>
+            </div>
             <div className="modal_title">LỰA CHỌN KÊNH MUA HÀNG ONLINE</div>
             <div className="shop_chanels">
-              <a
-                className="lazada"
-                target="_blank"
-                rel="noopener noreferrer"
-                href={SOCIAL_AND_SHOP_LINKS.lazada}
-              >
-                Lazada
-              </a>
-              <a
-                className="shopee"
-                target="_blank"
-                rel="noopener noreferrer"
-                href={SOCIAL_AND_SHOP_LINKS.shopee}
-              >
-                shopee
-              </a>
-              <a
-                className="tiktok-shop"
-                target="_blank"
-                rel="noopener noreferrer"
-                href={SOCIAL_AND_SHOP_LINKS.tiktokShop}
-              >
-                tiktok
-              </a>
+              {SOCIAL_AND_SHOP_LINKS.lazada && (
+                <a
+                  className="lazada"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  href={SOCIAL_AND_SHOP_LINKS.lazada}
+                >
+                  Lazada
+                </a>
+              )}
+              {SOCIAL_AND_SHOP_LINKS.shopee && (
+                <a
+                  className="shopee"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  href={SOCIAL_AND_SHOP_LINKS.shopee}
+                >
+                  shopee
+                </a>
+              )}
+              {SOCIAL_AND_SHOP_LINKS.tiktokShop && (
+                <a
+                  className="tiktok-shop"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  href={SOCIAL_AND_SHOP_LINKS.tiktokShop}
+                >
+                  tiktok
+                </a>
+              )}
             </div>
           </div>
         </div>
@@ -160,7 +170,7 @@ export function GlobalModals() {
               {applySuccess ? (
                 <div className="form_feedback_success">
                   Cảm ơn bạn <strong>{applicantName}</strong> đã ứng tuyển vị trí{' '}
-                  <strong>{applyJobTitle}</strong>! Phòng Nhân sự Dược phẩm Hoa Linh đã ghi nhận hồ sơ và sẽ liên hệ sớm nhất.
+                  <strong>{applyJobTitle}</strong>! Phòng Nhân sự <strong>{COMPANY.name}</strong> đã ghi nhận hồ sơ và sẽ liên hệ sớm nhất.
                 </div>
               ) : (
                 <div className="wpcf7">
@@ -265,7 +275,7 @@ export function GlobalModals() {
           </button>
           <img
             src={lightbox.src}
-            alt={lightbox.caption || 'Dược phẩm Hoa Linh'}
+            alt={lightbox.caption || 'XNK Trung ương 29'}
             onClick={(e) => e.stopPropagation()}
           />
           {lightbox.caption && (

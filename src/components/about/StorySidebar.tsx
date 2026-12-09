@@ -8,13 +8,12 @@ export default function StorySidebar() {
   const pathname = usePathname();
 
   const aboutLinks = [
-    { label: 'Câu chuyện Hoa Linh', href: '/ve-chung-toi/cau-chuyen-hoa-linh' },
+    { label: 'Câu chuyện XNK Trung ương 29', href: '/ve-chung-toi/cau-chuyen-hoa-linh' },
     {
       label: 'Trung tâm nghiên cứu sản phẩm',
       href: '/ve-chung-toi/trung-tam-nghien-cuu-san-pham',
     },
     { label: 'Nhà máy sản xuất', href: '/ve-chung-toi/nha-may-san-xuat' },
-    { label: 'Thành tựu đạt được', href: '/ve-chung-toi/thanh-tuu-dat-duoc' },
   ];
 
   return (

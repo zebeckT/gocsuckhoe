@@ -102,7 +102,7 @@ function SearchPageInner() {
                     Không tìm thấy nội dung nào khớp với từ khóa <strong>“{initialQuery}”</strong>.
                   </p>
                   <Link href="/san-pham" className="btn btn_more">
-                    Khám phá toàn bộ sản phẩm Hoa Linh
+                    Khám phá toàn bộ sản phẩm XNK Trung ương 29
                   </Link>
                 </div>
               )}

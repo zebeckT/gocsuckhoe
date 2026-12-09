@@ -37,7 +37,7 @@ export default function KhungHanhDongPage() {
           <div className="container container-min">
             <div className="content">
               <b>
-                Dược phẩm Hoa Linh xây dựng khung hành động dựa trên Định hướng phát triển bền vững,
+                XNK Trung ương 29 xây dựng khung hành động dựa trên Định hướng phát triển bền vững,
                 trách nhiệm xã hội
               </b>{' '}
               (Corporate Social Responsibility - CSR) và <b>bộ 3 tiêu chuẩn ESG</b> (Environment –

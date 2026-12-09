@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import StorySidebar from '@/components/about/StorySidebar';
 
 export const metadata: Metadata = {
-  title: 'Nhà máy sản xuất - Dược Hoa Linh',
+  title: 'Nhà máy sản xuất - XNK Trung ương 29',
 };
 
 export default function NhaMaySanXuatPage() {
@@ -12,7 +12,7 @@ export default function NhaMaySanXuatPage() {
       <section className="section">
         <img
           src="/theme-assets/img/about/story_main.jpg"
-          alt="Nhà máy sản xuất Dược phẩm Hoa Linh"
+          alt="Nhà máy sản xuất XNK Trung ương 29"
           style={{ width: '100%' }}
         />
       </section>
@@ -32,7 +32,7 @@ export default function NhaMaySanXuatPage() {
                         <b>đầu tư sản xuất</b>
                       </h1>
                       <p>
-                        Cùng với sự phát triển và mở rộng quy mô doanh nghiệp, Hoa Linh không ngừng
+                        Cùng với sự phát triển và mở rộng quy mô doanh nghiệp, XNK Trung ương 29 không ngừng
                         đầu tư cho hoạt động sản xuất từ cơ sở vật chất, máy móc thiết bị đến hệ
                         thống quản trị, nguồn lực con người nhằm đáp ứng nhu cầu ngày càng cao về
                         năng suất và sản lượng và đặc biệt là đảm bảo chất lượng sản phẩm.
@@ -58,8 +58,8 @@ export default function NhaMaySanXuatPage() {
                     Hai nhà máy <strong>quy mô lớn</strong>
                   </h2>
                   <p style={{ marginBottom: '2rem' }}>
-                    Dược phẩm Hoa Linh hiện có 2 nhà máy với quy mô lớn tại Khu công nghiệp Phùng, Hà
-                    Nội và Khu công nghiệp Đồng Văn, Hà Nam. Các nhà máy của Dược phẩm Hoa Linh áp
+                    XNK Trung ương 29 hiện có 2 nhà máy với quy mô lớn tại Khu công nghiệp Phùng, Hà
+                    Nội và Khu công nghiệp Đồng Văn, Hà Nam. Các nhà máy của XNK Trung ương 29 áp
                     dụng công nghệ sản xuất tiên tiến hàng đầu trên thế giới. Đội ngũ quản lý là
                     những dược sĩ giỏi chuyên môn và 100% công nhân hoàn thành chương trình đào tạo
                     dược tá.
@@ -81,7 +81,7 @@ export default function NhaMaySanXuatPage() {
                         <span className="strong">công nghệ hiện đại</span>
                       </h3>
                       <p>
-                        Hoa Linh hiện vận hành nhiều dây chuyền sản xuất hiện đại tự động hoá, sử
+                        XNK Trung ương 29 hiện vận hành nhiều dây chuyền sản xuất hiện đại tự động hoá, sử
                         dụng các công nghệ và thiết bị tiên tiến để tăng năng suất, chất lượng sản
                         phẩm. Quy trình sản xuất được tiêu chuẩn hoá, tối ưu hoá và được tuân thủ
                         chặt chẽ, hệ thống kiểm tra và kiểm định chất lượng được tích hợp vào quy
@@ -128,8 +128,8 @@ export default function NhaMaySanXuatPage() {
                         <span className="strong">tiêu chuẩn dược điển</span>
                       </h3>
                       <p>
-                        Để tối ưu chất lượng sản phẩm, bên cạnh việc đầu tư công nghệ sản xuất, Hoa
-                        Linh còn chú trọng lựa chọn nguyên liệu đầu vào. Nguồn nguyên liệu có xuất xứ
+                        Để tối ưu chất lượng sản phẩm, bên cạnh việc đầu tư công nghệ sản xuất, XNK
+                        Trung ương 29 còn chú trọng lựa chọn nguyên liệu đầu vào. Nguồn nguyên liệu có xuất xứ
                         từ những đối tác uy tín trên thế giới, đạt những tiêu chuẩn đã được chuẩn hoá
                         trong các tài liệu chuyên ngành trong nước và quốc tế như Dược điển Việt Nam,
                         Trung Quốc, Mỹ, Anh, Nhật Bản... Nguyên liệu nguồn gốc tự nhiên thảo dược
@@ -147,7 +147,7 @@ export default function NhaMaySanXuatPage() {
                         <span className="strong">tiêu chuẩn quốc tế</span>
                       </h3>
                       <p>
-                        Các nhà máy sản xuất của Dược phẩm Hoa Linh đạt các tiêu chuẩn quốc tế về
+                        Các nhà máy sản xuất của XNK Trung ương 29 đạt các tiêu chuẩn quốc tế về
                         thực hành tốt sản xuất thuốc, sản xuất mỹ phẩm, thực hành tốt bảo quản thuốc,
                         thực hành tốt kiểm nghiệm GMP - WHO, CGMP, GSP, GLP; đăng ký cơ sở FDA Hoa Kỳ
                         và đạt tiêu chuẩn quốc tế về hệ thống quản lý chất lượng sản phẩm, an toàn

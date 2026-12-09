@@ -3,7 +3,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Nâng tầm chất sống Việt - Dược Hoa Linh',
+  title: 'Nâng tầm chất sống Việt - XNK Trung ương 29',
 };
 
 export default function NangTamChatSongVietPage() {
@@ -14,7 +14,7 @@ export default function NangTamChatSongVietPage() {
           <h1>HÀNH TRÌNH NÂNG CAO CHẤT LƯỢNG CUỘC SỐNG NGƯỜI VIỆT</h1>
           <div className="detail">
             <p>
-              Hoa Linh tự hào là một trong những công ty dược phẩm hàng đầu tại Việt Nam, sở hữu hệ
+              XNK Trung ương 29 tự hào là một trong những công ty dược phẩm hàng đầu tại Việt Nam, sở hữu hệ
               sinh thái sản phẩm chất lượng tốt, có giá trị thiết thực, đóng góp vào sứ mệnh chung
               nâng tầm chất lượng cuộc sống cho người Việt
             </p>
@@ -34,7 +34,7 @@ export default function NangTamChatSongVietPage() {
               <p>
                 Y Dược cổ truyền và Y Dược hiện đại đều có những ưu điểm, thế mạnh và giá trị riêng.
                 Để thực hiện được mục tiêu chăm sóc sức khoẻ một cách vừa an toàn vừa hiệu quả cho
-                người tiêu dùng, Dược phẩm Hoa Linh chú trọng kế thừa và phát huy tinh hoa của cả
+                người tiêu dùng, XNK Trung ương 29 chú trọng kế thừa và phát huy tinh hoa của cả
                 hai nền Y Dược cổ truyền và hiện đại.
               </p>
             </div>
@@ -57,9 +57,9 @@ export default function NangTamChatSongVietPage() {
             </h2>
             <div className="detail">
               <p>
-                Những dược sĩ, bác sĩ của Dược phẩm Hoa Linh luôn kiên định với triết lý Khoẻ là
+                Những dược sĩ, bác sĩ của XNK Trung ương 29 luôn kiên định với triết lý Khoẻ là
                 khởi nguồn của Đẹp, đề cao việc nuôi dưỡng và chăm sóc vẻ đẹp tự nhiên, bền vững một
-                cách khoa học và an toàn. Từ triết lý đó, Dược phẩm Hoa Linh không ngừng nỗ lực
+                cách khoa học và an toàn. Từ triết lý đó, XNK Trung ương 29 không ngừng nỗ lực
                 nghiên cứu và phát triển nên những sản phẩm chăm sóc sắc đẹp gắn với tinh hoa y dược
                 cổ truyền phương Đông lành tính.
               </p>
@@ -84,7 +84,7 @@ export default function NangTamChatSongVietPage() {
             <div className="detail">
               <p>
                 Thực phẩm sức khoẻ là thành tựu tiếp nối trên hành trình không ngừng cải tiến, sáng
-                tạo sản phẩm của Dược phẩm Hoa Linh, bằng nền tảng chuyên môn Y - Dược, mong muốn
+                tạo sản phẩm của XNK Trung ương 29, bằng nền tảng chuyên môn Y - Dược, mong muốn
                 chắt lọc tinh tuý từ thiên nhiên, để đem đến những giải pháp chăm sóc sức khoẻ dựa
                 trên những nghiên cứu khoa học tin cậy cho đông đảo người tiêu dùng Việt.
               </p>

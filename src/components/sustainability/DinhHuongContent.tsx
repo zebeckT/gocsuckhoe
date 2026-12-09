@@ -46,15 +46,15 @@ export default function DinhHuongContent() {
               </p>
               <p style={{ marginBottom: '2rem' }}>
                 Là một doanh nghiệp Dược phẩm, với sứ mệnh nâng cao chất lượng cuộc sống người Việt,
-                Hoa Linh triển khai những hoạt động kinh doanh theo định hướng phát triển bền vững,
-                vì sự phát triển kinh tế, tiến bộ xã hội và bảo vệ môi trường. Dược phẩm Hoa Linh
+                XNK Trung ương 29 triển khai những hoạt động kinh doanh theo định hướng phát triển bền vững,
+                vì sự phát triển kinh tế, tiến bộ xã hội và bảo vệ môi trường. XNK Trung ương 29
                 luôn ý thức được trách nhiệm xã hội của doanh nghiệp, từ đó đóng góp vào sự phát
                 triển bền vững của Việt Nam nói riêng và Thế giới nói chung.
               </p>
               <div className="noidung" style={{ clear: 'both' }}>
                 <p className="title_noidung">
                   <strong>
-                    Định hướng phát triển bền vững của Dược phẩm Hoa Linh tập trung vào 5 nội dung
+                    Định hướng phát triển bền vững của XNK Trung ương 29 tập trung vào 5 nội dung
                     sau:
                   </strong>
                 </p>

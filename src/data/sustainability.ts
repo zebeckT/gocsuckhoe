@@ -28,22 +28,22 @@ export const SUSTAINABILITY_PILLARS = [
 
 export const SUSTAINABILITY_FEATURED_SLIDES = [
   {
-    title: 'LỄ KÝ KẾT BIÊN BẢN HỢP TÁC GHI NHỚ GIỮA DƯỢC PHẨM HOA LINH VÀ BỆNH VIỆN ĐẠI HỌC Y HÀ NỘI',
+    title: 'LỄ KÝ KẾT BIÊN BẢN HỢP TÁC GHI NHỚ GIỮA XNK TRUNG ƯƠNG 29 VÀ BỆNH VIỆN ĐẠI HỌC Y HÀ NỘI',
     image: '/uploads/2025/02/MG_7791-scaled.jpg',
     slug: 'le-ky-ket-bien-ban-hop-tac-ghi-nho-giua-duoc-pham-hoa-linh-va-benh-vien-dai-hoc-y-ha-noi',
   },
   {
-    title: 'DƯỢC PHẨM HOA LINH ĐỒNG HÀNH CÙNG QUỸ TẤM LÒNG VIỆT TRONG CHƯƠNG TRÌNH THIỆN NGUYỆN ĐÓN TẾT NGUYÊN ĐÁN CÙNG NGƯỜI DÂN LÀNG NỦ',
+    title: 'XNK TRUNG ƯƠNG 29 ĐỒNG HÀNH CÙNG QUỸ TẤM LÒNG VIỆT TRONG CHƯƠNG TRÌNH THIỆN NGUYỆN ĐÓN TẾT NGUYÊN ĐÁN CÙNG NGƯỜI DÂN LÀNG NỦ',
     image: '/uploads/2025/01/LN-15.jpg',
     slug: 'duoc-pham-hoa-linh-dong-hanh-cung-quy-tam-long-viet-tai-lang-nu',
   },
   {
-    title: 'NHÃN HÀNG NGỌC CHÂU – DƯỢC PHẨM HOA LINH KÝ KẾT HỢP TÁC CÙNG BỆNH VIỆN RĂNG HÀM MẶT TRUNG ƯƠNG CHĂM SÓC RĂNG MIỆNG CỘNG ĐỒNG',
+    title: 'NHÃN HÀNG NGỌC CHÂU – XNK TRUNG ƯƠNG 29 KÝ KẾT HỢP TÁC CÙNG BỆNH VIỆN RĂNG HÀM MẶT TRUNG ƯƠNG CHĂM SÓC RĂNG MIỆNG CỘNG ĐỒNG',
     image: '/uploads/2024/06/KY-KET-HOP-TAC-CUNG-BENH-VIEN-RANG-HAM-MAT-TRUNG-UONG-TRONG-VIEC-CHAM-SOC-RANG-MIENG-CONG-DONG.png',
     slug: 'chien-dich-ngoc-chau-chuyen-gia-cham-soc-nuou-loi',
   },
   {
-    title: '‘Tủ thuốc Bảo Thanh’ – Chương trình chăm sóc sức khỏe cộng đồng đầy ý nghĩa của Dược phẩm Hoa Linh',
+    title: '‘Tủ thuốc Bảo Thanh’ – Chương trình chăm sóc sức khỏe cộng đồng đầy ý nghĩa của XNK Trung ương 29',
     image: '/uploads/2024/06/Chuong-trinh-cham-soc-suc-khoe-cong-dong.png',
     slug: 'thu-vien-hoat-dong-tu-thuoc-bao-thanh-va-hoc-bong-da-huong',
   },
@@ -51,9 +51,9 @@ export const SUSTAINABILITY_FEATURED_SLIDES = [
 
 export const SUSTAINABILITY_OTHER_ACTIVITIES = [
   {
-    title: 'Dược phẩm Hoa Linh hành động vì môi trường, hướng tới mục tiêu phát triển bền vững',
+    title: 'XNK Trung ương 29 hành động vì môi trường, hướng tới mục tiêu phát triển bền vững',
     excerpt:
-      'Phát triển bền vững không chỉ là một chiến lược dài hạn, mà đã trở thành kim chỉ nam trong vận hành doanh nghiệp hiện đại. Với Dược phẩm Hoa Linh – đơn vị sở hữu các thương hiệu uy tín như thuốc ho bổ phế Bảo Thanh, dầu gội dược liệu Nguyên Xuân, kem đánh răng Ngọc Châu...',
+      'Phát triển bền vững không chỉ là một chiến lược dài hạn, mà đã trở thành kim chỉ nam trong vận hành doanh nghiệp hiện đại. Với XNK Trung ương 29 – đơn vị sở hữu các thương hiệu uy tín như thuốc ho bổ phế Bảo Thanh, dầu gội dược liệu Nguyên Xuân, kem đánh răng Ngọc Châu...',
     thumbnail: '/uploads/2025/05/600x375.png',
     slug: 'triet-ly-can-bang-tu-dong-y-den-kinh-doanh-ben-vung',
   },
@@ -65,17 +65,10 @@ export const SUSTAINABILITY_OTHER_ACTIVITIES = [
     slug: 'thu-vien-hoat-dong-tu-thuoc-bao-thanh-va-hoc-bong-da-huong',
   },
   {
-    title: 'DƯỢC PHẨM HOA LINH ĐỒNG HÀNH CÙNG BV ĐẠI HỌC Y HÀ NỘI KHÁM BỆNH & TẶNG QUÀ TẠI THANH HÓA',
+    title: 'XNK TRUNG ƯƠNG 29 ĐỒNG HÀNH CÙNG BV ĐẠI HỌC Y HÀ NỘI KHÁM BỆNH & TẶNG QUÀ TẠI THANH HÓA',
     excerpt:
       'Chương trình khám bệnh, tư vấn sức khỏe và cấp phát thuốc miễn phí cho hơn 450 người dân có hoàn cảnh khó khăn, gia đình chính sách.',
     thumbnail: '/uploads/2024/12/cover.jpg',
     slug: 'le-ky-ket-bien-ban-hop-tac-ghi-nho-giua-duoc-pham-hoa-linh-va-benh-vien-dai-hoc-y-ha-noi',
-  },
-  {
-    title: 'Dược phẩm Hoa Linh tiếp sức phong trào chạy bộ rèn luyện sức khỏe tích cực trên cả nước',
-    excerpt:
-      'Đồng hành cùng các giải chạy cộng đồng lớn trên toàn quốc nhằm lan tỏa lối sống năng động, chủ động chăm sóc sức khỏe thể chất và tinh thần cho người Việt.',
-    thumbnail: '/uploads/2024/06/Duoc-pham-Hoa-Linh-tiep-suc-phong-trao-chay-bo-tich-cuc-tren-ca-nuoc.png',
-    slug: 'duoc-pham-hoa-linh-25-nam-sen-trang-vung-tam-nang-tam-chat-song-viet',
   },
 ];

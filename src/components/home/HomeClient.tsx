@@ -8,6 +8,7 @@ import { HOME_HERO_SLIDES } from '@/data/home';
 import { getFeaturedHomeProducts } from '@/data/products';
 import { getHomeNewsPosts } from '@/data/media';
 import { FooterElement } from '@/components/layout/Footer';
+import { COMPANY } from '@/data/company';
 
 const TOTAL_SECTIONS = 7; // 0: Hero, 1: Nâng tầm, 2: Chuyên môn, 3: Công nghệ, 4: Sản phẩm, 5: Tin tức, 6: Footer
 
@@ -130,7 +131,9 @@ export default function HomeClient() {
         <div id="slider" className="swiper-container" style={{ position: 'relative', width: '100%' }}>
           <Swiper
             modules={[Autoplay, Navigation, Pagination]}
-            loop
+            // Swiper cần đủ slide để lặp vòng; với ít slide thì tua về slide đầu.
+            loop={HOME_HERO_SLIDES.length > 2}
+            rewind={HOME_HERO_SLIDES.length <= 2}
             autoplay={{ delay: 7000, disableOnInteraction: false }}
             slidesPerView={1}
             navigation={{
@@ -180,24 +183,27 @@ export default function HomeClient() {
       <section className="section" id="section1">
         <div className="container">
           <div className="section_top_content">
-            <div className="imgbg logo_text">Dược Phẩm Hoa Linh</div>
+            <div className="section1_brand_header">
+              <img src={COMPANY.logoHeader} alt={COMPANY.name} />
+              <div>
+                <strong>{COMPANY.nameUpper}</strong>
+                <span>{COMPANY.englishName}</span>
+              </div>
+            </div>
             <h2 className="section_top_title">
               Nâng tầm <br className="only_pc" />
               chất sống Việt
             </h2>
             <div className="section_top_text">
               <p>
-                Tự hào <b>Dược phẩm Hoa Linh</b>, với những trái tim sáng tựa hoa sen, tận tâm chăm
-                sóc sức khoẻ người Việt, nỗ lực không ngừng trên hành trình nâng cao chất lượng cuộc
-                sống cho mọi người, mọi gia đình trên khắp mọi miền đất nước.
+                Tự hào <b>{COMPANY.name}</b>, tận tâm chăm sóc sức khoẻ người Việt và kết nối giao
+                thương bền vững, nỗ lực không ngừng trên hành trình nâng cao chất lượng cuộc sống
+                cho mọi người, mọi gia đình trên khắp mọi miền đất nước.
               </p>
             </div>
             <div className="section_top_action">
               <Link className="btn" href="/ve-chung-toi/cau-chuyen-hoa-linh">
-                Câu chuyện Hoa Linh
-              </Link>
-              <Link className="btn" href="/ve-chung-toi/thanh-tuu-dat-duoc">
-                Uy tín chất lượng
+                Câu chuyện thương hiệu
               </Link>
               <Link className="btn" href="/dinh-huong">
                 Phát triển bền vững
@@ -219,7 +225,7 @@ export default function HomeClient() {
             <div className="section_top_text">
               <p>
                 Được thành lập và điều hành bởi đội ngũ thầy thuốc là các dược sĩ, bác sĩ giỏi chuyên
-                môn, sản phẩm của <b>Dược phẩm Hoa Linh</b> được định hướng chất lượng theo những tiêu
+                môn, sản phẩm của <b>XNK Trung ương 29</b> được định hướng chất lượng theo những tiêu
                 chuẩn khắt khe trong ngành Y – Dược, yếu tố hiệu quả và an toàn, lành tính luôn được
                 đặt lên hàng đầu.
               </p>
@@ -244,7 +250,7 @@ export default function HomeClient() {
             <div className="section_top_text">
               <p>
                 Tiến bộ khoa học, đổi mới công nghệ là đòn bẩy mạnh mẽ giúp doanh nghiệp nâng cao năng
-                suất và chất lượng sản phẩm. <strong>Dược phẩm Hoa Linh</strong> luôn ưu tiên ứng dụng
+                suất và chất lượng sản phẩm. <strong>XNK Trung ương 29</strong> luôn ưu tiên ứng dụng
                 công nghệ tiên tiến, dây chuyền sản xuất hiện đại bậc nhất nhằm đảm bảo tối ưu hoá
                 chất lượng sản phẩm.
               </p>
@@ -263,10 +269,10 @@ export default function HomeClient() {
         <div className="container">
           <div className="section_top_content" style={{ paddingBottom: '2rem', paddingTop: '2rem' }}>
             <h2 className="section_top_title">
-              Khám phá ngay <span className="sm">các sản phẩm từ Dược phẩm Hoa Linh</span>
+              Khám phá ngay <span className="sm">các sản phẩm từ XNK Trung ương 29</span>
             </h2>
             <p className="section_top_text">
-              Mỗi sản phẩm của <span className="strong">Dược phẩm Hoa Linh</span> là cả một câu chuyện
+              Mỗi sản phẩm của <span className="strong">XNK Trung ương 29</span> là cả một câu chuyện
               dài về trái tim nhạy cảm với những vấn đề sức khỏe con người và khối óc nhạy bén trong
               chuyên môn của những người làm nghề Y - Dược.
             </p>

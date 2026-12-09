@@ -7,6 +7,7 @@ import { Autoplay, Navigation, Thumbs } from 'swiper/modules';
 import type { Swiper as SwiperType } from 'swiper';
 import { Product } from '@/types';
 import { useUI } from '@/context/UIContext';
+import { HAS_SHOP_LINKS } from '@/data/navigation';
 
 export default function ProductDetailClient({
   product,
@@ -79,18 +80,20 @@ export default function ProductDetailClient({
                   )}
                 </div>
 
-                <div className="product_meta">
-                  <a
-                    href="#mua-hang"
-                    onClick={(e) => {
-                      e.preventDefault();
-                      openShopModal();
-                    }}
-                    style={{ backgroundColor: '#8ebe3f', color: '#fff', fontWeight: 600 }}
-                  >
-                    Mua hàng chính hãng
-                  </a>
-                </div>
+                {HAS_SHOP_LINKS && (
+                  <div className="product_meta">
+                    <a
+                      href="#mua-hang"
+                      onClick={(e) => {
+                        e.preventDefault();
+                        openShopModal();
+                      }}
+                      style={{ backgroundColor: '#8ebe3f', color: '#fff', fontWeight: 600 }}
+                    >
+                      Mua hàng chính hãng
+                    </a>
+                  </div>
+                )}
               </div>
             </div>
 
@@ -197,7 +200,7 @@ export default function ProductDetailClient({
                     <p>{product.shortDesc}</p>
                     <p style={{ marginTop: '1.5rem' }}>
                       Sản phẩm được nghiên cứu và sản xuất bởi{' '}
-                      <strong>Công ty Cổ phần Dược phẩm Hoa Linh</strong> trên dây chuyền hiện đại
+                      <strong>Công ty Cổ phần Xuất nhập khẩu Trung ương 29</strong> trên dây chuyền hiện đại
                       đạt tiêu chuẩn quốc tế GMP-WHO, CGMP, ISO 9001:2015, đảm bảo chất lượng, hiệu
                       quả và tính an toàn lành tính cho người sử dụng.
                     </p>

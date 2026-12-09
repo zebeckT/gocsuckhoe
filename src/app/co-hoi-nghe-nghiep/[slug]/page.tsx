@@ -4,6 +4,7 @@ import type { Metadata } from 'next';
 import Breadcrumb from '@/components/layout/Breadcrumb';
 import JobApplyActions from '@/components/careers/JobApplyActions';
 import { JOB_POSTINGS, getJobBySlug } from '@/data/careers';
+import { COMPANY } from '@/data/company';
 
 export function generateStaticParams() {
   return JOB_POSTINGS.map((j) => ({ slug: j.slug }));
@@ -17,7 +18,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const job = getJobBySlug(slug);
   return {
-    title: job ? `${job.title} - Tuyển dụng Dược Hoa Linh` : 'Tuyển dụng - Dược Hoa Linh',
+    title: job ? `${job.title} - Tuyển dụng XNK Trung ương 29` : 'Tuyển dụng - XNK Trung ương 29',
   };
 }
 
@@ -54,7 +55,7 @@ export default async function JobDetailPage({
             <div className="container_tuyendung post-content" style={{ marginTop: 0 }}>
               <p>
                 <strong>
-                  DƯỢC PHẨM HOA LINH – Phòng {job.department} cần tuyển: {job.title.toUpperCase()}
+                  {COMPANY.nameUpper} – Phòng {job.department} cần tuyển: {job.title.toUpperCase()}
                 </strong>
               </p>
               <p style={{ marginTop: '1rem' }}>

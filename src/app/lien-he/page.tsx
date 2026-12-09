@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import { COMPANY } from '@/data/company';
 
 export default function LienHePage() {
   const [name, setName] = useState('');
@@ -28,9 +29,9 @@ export default function LienHePage() {
             <h1>Liên hệ</h1>
             <div className="detail">
               <p>
-                Cảm ơn bạn đã quan tâm đến Dược phẩm Hoa Linh! Bạn có thể liên hệ với chúng tôi qua
-                Hotline hoặc các thông tin về Công ty được cung cấp phía dưới. Chúng tôi luôn sẵn
-                sàng lắng nghe bạn.
+                Cảm ơn bạn đã quan tâm đến <strong>{COMPANY.name}</strong>! Bạn có thể liên hệ với
+                chúng tôi qua email, biểu mẫu liên hệ hoặc thông tin trụ sở chính thức được cung cấp phía dưới. Chúng
+                tôi luôn sẵn sàng lắng nghe và hợp tác cùng Quý khách hàng, đối tác.
               </p>
             </div>
             <p>
@@ -44,62 +45,60 @@ export default function LienHePage() {
 
       <section id="contact">
         <div className="container">
-          <div className="contact_hotline">
-            <a href="tel:1900571255" className="hotline_number">
-              <span>Hotline</span>
-              <strong>1900.57.1255</strong>
-            </a>
-          </div>
+          {COMPANY.hotlineDisplay && (
+            <div className="contact_hotline">
+              <a href={`tel:${COMPANY.hotlineTel}`} className="hotline_number">
+                <span>Hotline</span>
+                <strong>{COMPANY.hotlineDisplay}</strong>
+              </a>
+            </div>
+          )}
 
           <div className="contact_group">
             <div className="address group">
               <div className="inn">
                 <p style={{ marginBottom: '1rem' }}>
-                  <b>Địa chỉ công ty</b>
+                  <b>Thông tin doanh nghiệp</b>
                 </p>
-                <div className="company_name">CÔNG TY CỔ PHẦN DƯỢC PHẨM HOA LINH</div>
+                <div className="company_name">{COMPANY.nameUpper}</div>
                 <ul>
                   <li>
-                    <b>Địa chỉ:</b> 56 Trương Công Giai, Phường Cầu Giấy, Thành phố Hà Nội.
+                    <b>Tên quốc tế:</b> {COMPANY.englishName}
                   </li>
                   <li>
-                    <b>Điện thoại:</b> (8424) 37676986 – 37556477 – 37557601
+                    <b>Mã số thuế:</b> {COMPANY.taxCode}
                   </li>
                   <li>
-                    <b>Hotline:</b> 1900.57.1255
+                    <b>Người đại diện pháp luật:</b> {COMPANY.legalRepresentative}
                   </li>
                   <li>
-                    <b>Fax:</b> (8424) 37556478
+                    <b>Địa chỉ trụ sở:</b> {COMPANY.address}
+                  </li>
+                  <li>
+                    <b>Ngày hoạt động:</b> {COMPANY.foundedDate} (Tình trạng: Đang hoạt động)
+                  </li>
+                  {COMPANY.hotlineDisplay && (
+                    <li>
+                      <b>Hotline:</b> {COMPANY.hotlineDisplay}
+                    </li>
+                  )}
+                  <li>
+                    <b>Email:</b> {COMPANY.email}
                   </li>
                 </ul>
 
                 <div className="brands">
                   <div className="brand">
-                    <div className="brand_name">CÔNG TY TNHH MTV DƯỢC PHẨM HOA LINH MIỀN NAM</div>
+                    <div className="brand_name">THÔNG TIN ĐĂNG KÝ KINH DOANH</div>
                     <ul>
                       <li>
-                        <b>Địa chỉ:</b> 18 Nguyễn Thế Lộc, Phường Bảy Hiền, TP Hồ Chí Minh.
+                        <b>Số GCN ĐKDN / MST:</b> {COMPANY.taxCode}
                       </li>
                       <li>
-                        <b>Điện thoại:</b> (028) 3811 3865
+                        <b>Cơ quan cấp:</b> {COMPANY.issuer}
                       </li>
                       <li>
-                        <b>Fax:</b> (028) 3811 9029
-                      </li>
-                    </ul>
-                  </div>
-
-                  <div className="brand">
-                    <div className="brand_name">CÔNG TY TNHH MTV DƯỢC PHẨM HOA LINH MIỀN TRUNG</div>
-                    <ul>
-                      <li>
-                        <b>Địa chỉ:</b> 308 Nguyễn Phước Lan, Phường Hòa Xuân, TP Đà Nẵng.
-                      </li>
-                      <li>
-                        <b>Điện thoại:</b> (023) 6367 6766
-                      </li>
-                      <li>
-                        <b>Fax:</b> (023) 6367 6755
+                        <b>Loại hình pháp lý:</b> Công ty cổ phần ngoài NN
                       </li>
                     </ul>
                   </div>
@@ -119,8 +118,8 @@ export default function LienHePage() {
                   {submitted ? (
                     <div className="form_feedback_success">
                       Cảm ơn <strong>{name}</strong>! Lời nhắn của bạn đã được gửi tới bộ phận Chăm
-                      sóc khách hàng Dược phẩm Hoa Linh. Chúng tôi sẽ phản hồi trong vòng 48 giờ làm
-                      việc.
+                      sóc khách hàng <strong>{COMPANY.name}</strong>. Chúng tôi sẽ phản hồi trong
+                      vòng 48 giờ làm việc.
                     </div>
                   ) : (
                     <div className="wpcf7">

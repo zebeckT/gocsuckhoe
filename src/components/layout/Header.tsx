@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { PRIMARY_MENU } from '@/data/navigation';
+import { COMPANY } from '@/data/company';
 import { LanguageCode, useUI } from '@/context/UIContext';
 import { NavItem } from '@/types';
 
@@ -96,8 +97,16 @@ export default function Header() {
           >
             Menu
           </button>
-          <Link href="/" className="logo" aria-label="Dược Hoa Linh - Trang chủ">
-            Dược Hoa Linh
+          <Link href="/" className="brand_logo_link" aria-label={`${COMPANY.name} - Trang chủ`}>
+            <img
+              src={COMPANY.logoHeader}
+              alt={COMPANY.name}
+              className="brand_logo_img"
+            />
+            <span className="brand_logo_text">
+              <small>CÔNG TY CỔ PHẦN</small>
+              <strong>{COMPANY.shortName.toUpperCase()}</strong>
+            </span>
           </Link>
           <button
             type="button"

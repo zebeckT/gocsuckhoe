@@ -24,7 +24,7 @@ export default function SustainabilityHero() {
             <div className="detail">
               <p>
                 Là một doanh nghiệp Dược phẩm, với sứ mệnh nâng cao chất lượng cuộc sống người Việt,
-                Hoa Linh triển khai những hoạt động kinh doanh theo định hướng phát triển bền vững,
+                XNK Trung ương 29 triển khai những hoạt động kinh doanh theo định hướng phát triển bền vững,
                 đảm bảo hài hoà giữa sự tăng trưởng kinh tế, tiến bộ xã hội và bảo vệ môi trường. Từ
                 đó đóng góp vào sự phát triển bền vững của Việt Nam nói riêng và Thế giới nói chung.
               </p>

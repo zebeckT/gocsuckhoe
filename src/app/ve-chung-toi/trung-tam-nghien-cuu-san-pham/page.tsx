@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import StorySidebar from '@/components/about/StorySidebar';
 
 export const metadata: Metadata = {
-  title: 'Trung tâm nghiên cứu sản phẩm - Dược Hoa Linh',
+  title: 'Trung tâm nghiên cứu sản phẩm - XNK Trung ương 29',
 };
 
 export default function TrungTamNghienCuuPage() {
@@ -30,9 +30,9 @@ export default function TrungTamNghienCuuPage() {
                 </h1>
                 <div className="content content_about">
                   <p style={{ marginBottom: '2rem' }}>
-                    Lấy chất lượng sản phẩm làm kim chỉ nam cho sự phát triển doanh nghiệp, Dược phẩm
-                    Hoa Linh đặc biệt chú trọng hoạt động nghiên cứu sản phẩm. Trải qua hơn 20 năm nỗ
-                    lực xây dựng, Trung tâm nghiên cứu của Dược phẩm Hoa Linh ngày càng hoàn thiện
+                    Lấy chất lượng sản phẩm làm kim chỉ nam cho sự phát triển doanh nghiệp,
+                    XNK Trung ương 29 đặc biệt chú trọng hoạt động nghiên cứu sản phẩm. Với sự nỗ
+                    lực không ngừng, Trung tâm nghiên cứu của XNK Trung ương 29 ngày càng hoàn thiện
                     hơn về mọi mặt.
                   </p>
                   <img
@@ -52,7 +52,7 @@ export default function TrungTamNghienCuuPage() {
                         <span className="strong">giỏi chuyên môn</span>
                       </h3>
                       <p style={{ marginBottom: '1.5rem' }}>
-                        Hoa Linh có đội ngũ cán bộ nghiên cứu là các Dược sĩ không những giỏi chuyên
+                        XNK Trung ương 29 có đội ngũ cán bộ nghiên cứu là các Dược sĩ không những giỏi chuyên
                         môn, được đào tạo tại các trường Đại học danh tiếng trong và ngoài nước, mà
                         còn hết sức tâm huyết, ý thức làm nghề chuyên nghiệp, luôn tuân thủ những
                         tiêu chuẩn khắt khe trong ngành, đặt tính an toàn và hiệu quả của sản phẩm
@@ -76,7 +76,7 @@ export default function TrungTamNghienCuuPage() {
                         <span className="strong">những sản phẩm ưu việt</span>
                       </h3>
                       <p style={{ marginBottom: '1.5rem' }}>
-                        Chức năng và nhiệm vụ của Trung tâm nghiên cứu Hoa Linh là cải tiến các sản
+                        Chức năng và nhiệm vụ của Trung tâm nghiên cứu XNK Trung ương 29 là cải tiến các sản
                         phẩm hiện có nhằm đáp ứng tối đa nhu cầu của khách hàng, đồng thời nghiên
                         cứu, sáng tạo và phát triển những sản phẩm mới ưu việt đem lại những giá trị
                         thiết thực cho người tiêu dùng.
@@ -102,7 +102,7 @@ export default function TrungTamNghienCuuPage() {
                       </h3>
                       <p>
                         Trên nền tảng chuyên môn Y - Dược, song song với việc nghiên cứu các sản
-                        phẩm dược phẩm, Hoa Linh còn phát triển các thương hiệu dược mỹ phẩm, thực
+                        phẩm dược phẩm, XNK Trung ương 29 còn phát triển các thương hiệu dược mỹ phẩm, thực
                         phẩm sức khoẻ chất lượng chuẩn quốc tế, chăm sóc thể chất và vẻ đẹp con
                         người, nâng cao chất lượng cuộc sống.
                         <br />

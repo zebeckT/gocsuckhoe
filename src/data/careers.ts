@@ -1,3 +1,4 @@
+import { COMPANY } from "./company";
 import { JobPosting } from '@/types';
 
 export const JOB_POSTINGS: JobPosting[] = [
@@ -24,8 +25,8 @@ export const JOB_POSTINGS: JobPosting[] = [
       'Có năng lực đàm phán tốt, tự tin, sáng tạo và có nhiều ý tưởng áp dụng thực tế.',
     ],
     workTime: 'Thứ 2 – sáng Thứ 7',
-    workAddress: '56 Trương Công Giai, Phường Cầu Giấy, Hà Nội',
-    contactEmail: 'tuyendung@hoalinhpharma.com.vn',
+    workAddress: 'Số 3 Ngõ 71 Phố Đỗ Quang, Phường Yên Hòa, Quận Cầu Giấy, Hà Nội',
+    contactEmail: 'tuyendung@xnk29.vn',
   },
   {
     slug: 'chuyen-vien-nghien-cuu-phat-trien-san-pham-rd',
@@ -47,8 +48,8 @@ export const JOB_POSTINGS: JobPosting[] = [
       'Cẩn trọng, tỉ mỉ, đam mê nghiên cứu khoa học.',
     ],
     workTime: 'Thứ 2 – sáng Thứ 7',
-    workAddress: '56 Trương Công Giai, Phường Cầu Giấy, Hà Nội',
-    contactEmail: 'tuyendung@hoalinhpharma.com.vn',
+    workAddress: 'Số 3 Ngõ 71 Phố Đỗ Quang, Phường Yên Hòa, Quận Cầu Giấy, Hà Nội',
+    contactEmail: 'tuyendung@xnk29.vn',
   },
   {
     slug: 'trinh-duoc-vien-khu-vuc-ha-noi',
@@ -69,8 +70,8 @@ export const JOB_POSTINGS: JobPosting[] = [
       'Giao tiếp tốt, trung thực, nhiệt huyết với công việc phát triển thị trường.',
     ],
     workTime: 'Thứ 2 – Thứ 7',
-    workAddress: '56 Trương Công Giai, Phường Cầu Giấy, Hà Nội',
-    contactEmail: 'tuyendung@hoalinhpharma.com.vn',
+    workAddress: 'Số 3 Ngõ 71 Phố Đỗ Quang, Phường Yên Hòa, Quận Cầu Giấy, Hà Nội',
+    contactEmail: 'tuyendung@xnk29.vn',
   },
   {
     slug: 'nhan-vien-quay-dung-video-editor',
@@ -90,8 +91,8 @@ export const JOB_POSTINGS: JobPosting[] = [
       'Tối thiểu 1 năm kinh nghiệm ở vị trí tương đương tại Agency hoặc doanh nghiệp FMCG/Dược.',
     ],
     workTime: 'Thứ 2 – sáng Thứ 7',
-    workAddress: '56 Trương Công Giai, Phường Cầu Giấy, Hà Nội',
-    contactEmail: 'tuyendung@hoalinhpharma.com.vn',
+    workAddress: 'Số 3 Ngõ 71 Phố Đỗ Quang, Phường Yên Hòa, Quận Cầu Giấy, Hà Nội',
+    contactEmail: 'tuyendung@xnk29.vn',
   },
   {
     slug: 'giam-sat-ban-hang-khu-vuc-mien-nam',
@@ -112,7 +113,7 @@ export const JOB_POSTINGS: JobPosting[] = [
     ],
     workTime: 'Thứ 2 – Thứ 7',
     workAddress: '18 Nguyễn Thế Lộc, Phường Bảy Hiền, TP Hồ Chí Minh',
-    contactEmail: 'tuyendung.mn@hoalinhpharma.com.vn',
+    contactEmail: COMPANY.recruitmentEmail,
   },
   {
     slug: 'trinh-duoc-vien-khu-vuc-mien-trung',
@@ -125,7 +126,7 @@ export const JOB_POSTINGS: JobPosting[] = [
     isOpen: true,
     description: [
       'Phụ trách chăm sóc khách hàng nhà thuốc và đại lý khu vực Đà Nẵng và các tỉnh lân cận.',
-      'Triển khai các chương trình chăm sóc điểm bán của Dược phẩm Hoa Linh Miền Trung.',
+      'Triển khai các chương trình chăm sóc điểm bán của XNK Trung ương 29 Miền Trung.',
     ],
     requirements: [
       'Yêu thích kinh doanh, am hiểu địa bàn Đà Nẵng / Miền Trung.',
@@ -133,7 +134,7 @@ export const JOB_POSTINGS: JobPosting[] = [
     ],
     workTime: 'Thứ 2 – Thứ 7',
     workAddress: '308 Nguyễn Phước Lan, Phường Hòa Xuân, TP Đà Nẵng',
-    contactEmail: 'tuyendung.mt@hoalinhpharma.com.vn',
+    contactEmail: COMPANY.recruitmentEmail,
   },
   {
     slug: 'ky-su-dam-bao-chat-luong-qa-nha-may-dong-van',
@@ -154,7 +155,7 @@ export const JOB_POSTINGS: JobPosting[] = [
     ],
     workTime: 'Thứ 2 – Thứ 7 (Có xe đưa đón từ Hà Nội)',
     workAddress: 'KCN Đồng Văn, Thị xã Duy Tiên, Tỉnh Hà Nam',
-    contactEmail: 'tuyendung@hoalinhpharma.com.vn',
+    contactEmail: COMPANY.recruitmentEmail,
   },
 ];
 

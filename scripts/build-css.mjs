@@ -17,7 +17,7 @@ const lienHeCss = localizeCss(fs.readFileSync(path.join(SCRATCH_DIR, 'lien-he.cs
 // Scope nang-tam.css generic `section{...}` rules under `#nang-tam-page` so they don't pollute other pages!
 let nangTamCss = localizeCss(fs.readFileSync(path.join(SCRATCH_DIR, 'nang-tam.css'), 'utf8'));
 nangTamCss = nangTamCss
-  .replace(/(^|[}])section(\s*[{.]|\s+h2)/g, '$1#nang-tam-page section$2');
+  .replace(/(^|[{}])section(\s*[{.]|\s+h2)/g, '$1#nang-tam-page section$2');
 
 const extraCss = `
 /* Next.js & Swiper v11 compatibility + Fullpage smooth transitions */
@@ -468,6 +468,238 @@ body.fp-locked {
     width: 3rem;
     height: 2rem;
   }
+}
+
+/* Global Font Enforcement: Be Vietnam Pro everywhere across the entire website */
+html,
+body,
+button,
+input,
+select,
+textarea,
+table,
+th,
+td,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+#lich-su-phat-trien .histories .timeline:after,
+.post-type-product:not(.acf_content),
+.product_content {
+  font-family: "Be Vietnam Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+}
+
+/* Completely remove legacy Hoa Linh background logos & lotus icons so zero overlap ever happens */
+.logo,
+#fullpage .section_top_content .logo_text,
+footer .hoalinh_info .logo_hoalinh a {
+  background: none !important;
+  background-image: none !important;
+  width: auto !important;
+  aspect-ratio: auto !important;
+  text-indent: 0 !important;
+  overflow: visible !important;
+}
+
+footer .hoalinh_info .logo_hoalinh a:hover {
+  filter: none !important;
+  opacity: 0.95;
+}
+
+/* Replace Hoa Linh lotus section icons with Logo 29 across Media / Blog / Category titles & News fallback */
+.blog_title::before,
+.single_ttsk .blog_title::before {
+  background: url(/brand/logo-header-120h.png) left center / contain no-repeat !important;
+  margin-right: 0.8rem;
+}
+
+.post .thumbnail a .post_title {
+  background: #0d6e3a url(/brand/post-fallback.png) center / cover no-repeat !important;
+}
+
+/* New Brand Logo 29 Lockups (Header, Footer, Home Section 1, Shop Modal) */
+.brand_logo_link {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.1rem;
+  text-decoration: none;
+  color: inherit;
+  transition: opacity 0.2s ease;
+}
+
+.brand_logo_link:hover {
+  opacity: 0.92;
+}
+
+.brand_logo_img {
+  height: 5.2rem;
+  width: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.brand_logo_text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.22;
+}
+
+.brand_logo_text small {
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: #555;
+  text-transform: uppercase;
+}
+
+.brand_logo_text strong {
+  font-size: 1.52rem;
+  font-weight: 700;
+  color: #008a42;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+@media screen and (max-width: 767px) {
+  .brand_logo_img {
+    height: 4.2rem;
+  }
+  .brand_logo_text small {
+    font-size: 0.95rem;
+  }
+  .brand_logo_text strong {
+    font-size: 1.32rem;
+  }
+}
+
+footer .hoalinh_info .logo_hoalinh {
+  margin-bottom: 3.6rem;
+}
+
+footer .hoalinh_info .logo_hoalinh a.footer_brand_lockup {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 1.8rem;
+  text-decoration: none;
+  color: #fff;
+  max-width: 100%;
+}
+
+.footer_brand_lockup .footer_brand_img {
+  height: 7.2rem;
+  width: auto;
+  object-fit: contain;
+  background: #ffffff;
+  padding: 0.7rem 1rem;
+  border-radius: 1.4rem;
+  box-shadow: 0 0.4rem 1.4rem rgba(0, 0, 0, 0.18);
+  flex-shrink: 0;
+}
+
+.footer_brand_lockup .footer_brand_text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.footer_brand_lockup .footer_brand_text strong {
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #ffffff;
+  letter-spacing: 0.01em;
+}
+
+.footer_brand_lockup .footer_brand_text span {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.92);
+  letter-spacing: 0.03em;
+}
+
+@media screen and (max-width: 767px) {
+  footer .hoalinh_info .logo_hoalinh a.footer_brand_lockup {
+    flex-direction: row;
+    align-items: center;
+    gap: 1.2rem;
+  }
+  .footer_brand_lockup .footer_brand_img {
+    height: 5.4rem;
+    padding: 0.5rem 0.7rem;
+  }
+  .footer_brand_lockup .footer_brand_text strong {
+    font-size: 1.45rem;
+  }
+  .footer_brand_lockup .footer_brand_text span {
+    font-size: 1.1rem;
+  }
+}
+
+.section1_brand_header {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.4rem;
+  margin-bottom: 4.5rem;
+}
+
+.section1_brand_header img {
+  height: 6rem;
+  width: auto;
+  object-fit: contain;
+}
+
+.section1_brand_header strong {
+  display: block;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #00a551;
+  line-height: 1.25;
+}
+
+.section1_brand_header span {
+  display: block;
+  font-size: 1.2rem;
+  color: #666;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+@media screen and (max-width: 767px) {
+  .section1_brand_header {
+    margin-bottom: 2rem;
+  }
+  .section1_brand_header img {
+    height: 4.4rem;
+  }
+  .section1_brand_header strong {
+    font-size: 1.35rem;
+  }
+  .section1_brand_header span {
+    font-size: 1.05rem;
+  }
+}
+
+.modal_brand_logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 1.8rem;
+  text-align: center;
+}
+
+.modal_brand_logo img {
+  height: 6.4rem;
+  width: auto;
+  object-fit: contain;
+}
+
+.modal_brand_logo strong {
+  font-size: 1.5rem;
+  color: #00a551;
 }
 `;
 

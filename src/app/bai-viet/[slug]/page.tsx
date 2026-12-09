@@ -23,10 +23,10 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = getPostBySlug(slug);
   if (!post) {
-    return { title: 'Bài viết - Dược Hoa Linh' };
+    return { title: 'Bài viết - XNK Trung ương 29' };
   }
   return {
-    title: `${post.title} - Dược Hoa Linh`,
+    title: `${post.title} - XNK Trung ương 29`,
     description: post.excerpt,
   };
 }
@@ -111,14 +111,16 @@ export default async function PostDetailPage({
                       allowFullScreen
                     />
                   ) : (
-                    <a
-                      href={SOCIAL_AND_SHOP_LINKS.youtube}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="youtube-channel-card"
-                    >
-                      Xem thêm video của Dược Hoa Linh trên YouTube
-                    </a>
+                    SOCIAL_AND_SHOP_LINKS.youtube && (
+                      <a
+                        href={SOCIAL_AND_SHOP_LINKS.youtube}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="youtube-channel-card"
+                      >
+                        Xem thêm video của XNK Trung ương 29 trên YouTube
+                      </a>
+                    )
                   )}
                 </div>
 
@@ -126,7 +128,7 @@ export default async function PostDetailPage({
                   <div>
                     Đăng bởi{' '}
                     <Link href="/ve-chung-toi" className="author-link">
-                      Dược Hoa Linh
+                      XNK Trung ương 29
                     </Link>
                   </div>
                 </div>
