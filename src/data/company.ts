@@ -3,6 +3,9 @@ export const COMPANY = {
   nameUpper: 'CÔNG TY CỔ PHẦN XUẤT NHẬP KHẨU TRUNG ƯƠNG 29',
   shortName: 'XNK Trung ương 29',
   englishName: '29 CENTRAL IMPORT-EXPORT JOINT STOCK COMPANY',
+  // Dùng thay cho tên tiếng Việt khi trang được dịch sang ngôn ngữ khác (xem src/lib/brandNameGuard.ts).
+  englishNameTitle: '29 Central Import-Export Joint Stock Company',
+  englishShortName: '29 Central Import-Export JSC',
   taxCode: '0111682372',
   legalRepresentative: 'Nguyễn Hải Anh',
   foundedDate: '30/10/2026',

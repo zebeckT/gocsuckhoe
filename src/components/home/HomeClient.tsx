@@ -183,7 +183,7 @@ export default function HomeClient() {
       <section className="section" id="section1">
         <div className="container">
           <div className="section_top_content">
-            <div className="section1_brand_header">
+            <div className="section1_brand_header notranslate" translate="no">
               <img src={COMPANY.logoHeader} alt={COMPANY.name} />
               <div>
                 <strong>{COMPANY.nameUpper}</strong>

@@ -665,3 +665,4 @@ footer .footer_brand_text span{font-size:1.2rem;font-weight:500;opacity:.85;lett
 .slider_btn:hover{background-color:rgba(3,108,38,.1)}
 #fullpage #section_slider .slider_pagination .swiper-pagination-bullet,.product_cat_slider .swiper-pagination .swiper-pagination-bullet{background-color:var(--brand-btn)}
 #mouse_scroll{background-image:url(/brand/mouse-scroll-brand.svg)}
+@media screen and (min-width: 768px){#site_header.header_single_row .header_wrap{max-width:1480px;gap:clamp(1.6rem,1.8vw,4rem)}#site_header.header_single_row .header_right{min-width:0;padding-left:clamp(1.4rem,1.6vw,3.2rem)}#site_header.header_single_row .header_right_bot{min-width:0;gap:clamp(1rem,1.1vw,2.4rem)}#site_header.header_single_row #primary_menu{min-width:0;margin-right:0}#site_header.header_single_row #primary_menu>ul{gap:clamp(.8rem,1.25vw,2.2rem)}#site_header.header_single_row #primary_menu>ul>li>a{font-size:clamp(1.2rem,.98vw,1.48rem)}}
