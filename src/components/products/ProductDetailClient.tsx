@@ -88,7 +88,7 @@ export default function ProductDetailClient({
                         e.preventDefault();
                         openShopModal();
                       }}
-                      style={{ backgroundColor: '#8ebe3f', color: '#fff', fontWeight: 600 }}
+                      style={{ backgroundColor: '#036c26', color: '#fff', fontWeight: 600 }}
                     >
                       Mua hàng chính hãng
                     </a>
